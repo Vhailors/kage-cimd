@@ -2,20 +2,22 @@
   "client_id": "https://vhailors.github.io/kage-cimd/cimd.json",
   "client_name": "Kage Security Harness MCP Client",
   "client_uri": "https://vhailors.github.io/kage-cimd/",
-  "contacts": [
-    "kage@example.com"
-  ],
-  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "kage-harness-1",
+        "n": "9keY2h1Q6oQ3FNTSlpBqtqtWqtPe50HAxcz8tO5YQY-JGq17QYlfi4qQ7bmRMmIOsZwRVzqwe1N7_IaIcBwYKOJvP5p13O0r0atYRIia2J4qjj803E2fDGC3a48cUAU4CCat0I3iyocsfjZ8nUqtDNwXjKI12DVKMDJ8dK0QGDh3oIX4WwRhuK9aGoafAGa9azsg0kPpcFR_uc99DKXpFS16Ys54lGL8JCNohm3h4LiAOfwoKNh40yNVscrXTtKoY0FF0O-b9gc8bK2P-QzJjnzSAInOwnkodpxv69-VjsNij_rZ3DIxt2mALlWo7koQpW-Q3NkNN0ARrF4_8UIjow",
+        "e": "AQAB"
+      }
+    ]
+  },
   "grant_types": [
-    "client_credentials",
-    "authorization_code",
-    "refresh_token"
+    "client_credentials"
   ],
-  "response_types": [
-    "code"
-  ],
-  "redirect_uris": [
-    "https://vhailors.github.io/kage-cimd/cb"
-  ],
+  "response_types": [],
   "scope": "mcp"
 }
