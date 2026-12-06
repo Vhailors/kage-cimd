@@ -16,8 +16,16 @@
     ]
   },
   "grant_types": [
-    "client_credentials"
+    "client_credentials",
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code"
   ],
-  "response_types": [],
+  "response_types": [
+    "code"
+  ],
+  "redirect_uris": [
+    "https://vhailors.github.io/kage-cimd/cb"
+  ],
   "scope": "mcp"
 }
